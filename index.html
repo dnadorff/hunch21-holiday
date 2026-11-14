@@ -236,7 +236,7 @@ input.code{font-family:var(--font-display);font-weight:800;font-size:1.6rem;lett
         <button class="btn" id="joinBtn" type="button">Join with a code</button>
       </div>
     </div>
-    <p class="muted small"><span id="bankCount">372</span> holiday questions, and no question repeats until the whole deck has been used. The phone keeps the answers hidden until the reveal. Works offline once installed. Build 213a9c1f.</p>
+    <p class="muted small"><span id="bankCount">372</span> holiday questions, and no question repeats until the whole deck has been used. The phone keeps the answers hidden until the reveal. Works offline once installed. Build 22203f15.</p>
   </section>
 
   <!-- LINKED GAME SETUP -->
@@ -493,6 +493,79 @@ const BANK = [
 {q:"Number of letters in Saint Lucia, whose festival lights up Sweden on December 13",a:10,why:"S-A-I-N-T L-U-C-I-A. Girls wear crowns of candles in her honor."},
 {q:"Number of letters in Las Posadas",a:10,why:"L-A-S P-O-S-A-D-A-S. It means the inns."},
 ];
+
+// Holiday pop culture from the 1960s through the 1990s (added Nov 2026). Appended so saved games pick these up.
+BANK.push(
+// value 0
+{q:"Number of decorations on the Festivus pole in Seinfeld",a:0,why:"None. Frank Costanza prefers a plain aluminum pole and finds tinsel distracting."},
+{q:"Number of legs on a Pet Rock, the 1975 Christmas fad",a:0,why:"None. It was a smooth stone in a gift box with an owner's manual, and it sold over a million."},
+{q:"Number of full Simpsons episodes that aired before the 1989 Christmas episode Simpsons Roasting on an Open Fire",a:0,why:"None. That Christmas episode was the first full Simpsons episode, where the family adopts Santa's Little Helper."},
+// value 1
+{q:"Place Snoopy's doghouse wins in the lights and display contest in A Charlie Brown Christmas",a:1,why:"First prize, much to Charlie Brown's dismay."},
+{q:"Number of characters in the 1964 Rudolph special who would rather be a dentist than an elf",a:1,why:"Just Hermey, who later pulls the Abominable Snow Monster's teeth."},
+{q:"Number of turtle dove ornaments Kevin gives the Pigeon Lady in Home Alone 2",a:1,why:"He gives her one and keeps the other, so they each have one as a sign of friendship."},
+{q:"Number of years the Jelly of the Month Club lasts in Christmas Vacation",a:1,why:"Cousin Eddie calls it the gift that keeps on giving the whole year."},
+{q:"Number of times the Star Wars Holiday Special aired on U.S. TV",a:1,why:"It aired once, on CBS in November 1978, and was never shown on American TV again."},
+{q:"Number of buttons on a classic Atari 2600 joystick",a:1,why:"One red fire button. The Atari was a top Christmas gift in the early 1980s."},
+{q:"Number of tarantulas Kevin puts on Marv's face in Home Alone",a:1,why:"Just one, his brother Buzz's tarantula, Axl."},
+{q:"Number of turkeys the Bumpus hounds steal in A Christmas Story",a:1,why:"One turkey, so the Parker family has Christmas dinner at a Chinese restaurant."},
+{q:"Number of signatures on the bottom of a Cabbage Patch Kids doll",a:1,why:"Creator Xavier Roberts' signature. The dolls caused shopping-mall stampedes in 1983."},
+// value 2
+{q:"Number of members of Wham!, who released Last Christmas in 1984",a:2,why:"George Michael and Andrew Ridgeley."},
+{q:"Number of Carpenters, who recorded Merry Christmas Darling in 1970",a:2,why:"Karen and Richard Carpenter, a sister and brother."},
+{q:"Number of languages sung in Feliz Navidad",a:2,why:"Spanish and English. José Feliciano added the English part so U.S. radio would play it."},
+{q:"Number of characters Boris Karloff voices in the 1966 How the Grinch Stole Christmas",a:2,why:"The narrator and the Grinch. Thurl Ravenscroft, the voice of Tony the Tiger, sang You're a Mean One, Mr. Grinch."},
+{q:"Number of words Frosty says when the magic hat brings him to life in the 1969 special",a:2,why:"Happy Birthday!"},
+{q:"Number of elves Mrs. Claus sends to find Christmas spirit in The Year Without a Santa Claus",a:2,why:"Jingle and Jangle, along with the young reindeer Vixen."},
+{q:"Number of Griswold kids in Christmas Vacation",a:2,why:"Audrey and Rusty."},
+{q:"Number of light bulbs that baked the cakes in the original 1963 Easy-Bake Oven",a:2,why:"Two ordinary 100-watt light bulbs."},
+{q:"Number of knobs on an Etch A Sketch",a:2,why:"One draws left and right, the other up and down. It was the hot toy of Christmas 1960."},
+{q:"Number of languages an American 1998 Furby speaks",a:2,why:"Furbish, its own made-up language, and English, which it seems to learn over time."},
+{q:"Number of narrators in The Muppet Christmas Carol",a:2,why:"Gonzo, playing Charles Dickens, and Rizzo the Rat."},
+// value 3
+{q:"Number of members of Run-DMC, who rapped Christmas in Hollis in 1987",a:3,why:"Run, DMC, and Jam Master Jay."},
+{q:"Number of Wilson brothers in the Beach Boys, who released Little Saint Nick in 1963",a:3,why:"Brian, Dennis, and Carl Wilson."},
+{q:"Number of musicians in the Vince Guaraldi Trio, who played the music for A Charlie Brown Christmas",a:3,why:"Piano, bass, and drums. Christmas Time Is Here and Linus and Lucy are from that 1965 album."},
+{q:"Number of stacked wing layers on a Fokker triplane, the Red Baron's famous plane from Snoopy's Christmas",a:3,why:"Tri means three. In the 1967 song, Snoopy and the Red Baron call a Christmas truce."},
+{q:"Number of grown-ups who tell Ralphie he'll shoot his eye out in A Christmas Story",a:3,why:"His mother, his teacher Miss Shields, and the department store Santa."},
+{q:"Number of rules for caring for a Mogwai in Gremlins",a:3,why:"No bright light, no water, and never feed it after midnight."},
+{q:"Number of trick-or-treaters who kidnap Santa in The Nightmare Before Christmas",a:3,why:"Lock, Shock, and Barrel."},
+{q:"Number of family members waiting for Chewbacca at home in the Star Wars Holiday Special",a:3,why:"His wife Malla, his father Itchy, and his son Lumpy."},
+{q:"Number of buttons on a Tamagotchi",a:3,why:"Three buttons to pick, confirm, and cancel as you fed, cleaned, and played with your digital pet, the 1997 craze."},
+// value 4
+{q:"Number of members of Boyz II Men, who released Christmas Interpretations in 1993",a:4,why:"Nathan, Wanya, Shawn, and Michael."},
+{q:"Number of buttons on an original NES controller, not counting the direction pad",a:4,why:"A, B, Select, and Start."},
+{q:"Number of shades of gray the original 1989 Game Boy screen could show",a:4,why:"Four shades on its greenish screen. Tetris came in the box."},
+{q:"Number of hippos in Hungry Hungry Hippos",a:4,why:"Four hungry hippos chomping marbles since 1978."},
+{q:"Number of colored buttons on the electronic game Simon",a:4,why:"Red, blue, green, and yellow."},
+{q:"Number of words in Angels with Filthy Souls, the gangster movie Kevin watches in Home Alone",a:4,why:"It was made up for Home Alone. Keep the change, ya filthy animal."},
+// value 5
+{q:"Number of members of New Kids on the Block, who released Merry, Merry Christmas in 1989",a:5,why:"Donnie, Jordan, Jonathan, Joey, and Danny."},
+{q:"Number of cents Lucy charges for psychiatric help in A Charlie Brown Christmas",a:5,why:"Five cents. The Doctor Is In."},
+{q:"Number of years between Band Aid's Do They Know It's Christmas? and Band Aid II's remake",a:5,why:"1984 to 1989."},
+{q:"Number of words in the title Do They Know It's Christmas?",a:5,why:"Do, They, Know, It's, Christmas."},
+{q:"Number of gold rings Miss Piggy belts out in John Denver and the Muppets' Twelve Days of Christmas",a:5,why:"Five! Gold! Rings! She grabs that line every time, from their 1979 special."},
+{q:"Number of Jackson brothers who recorded The Jackson 5 Christmas Album in 1970",a:5,why:"Jackie, Tito, Jermaine, Marlon, and Michael."},
+// value 6
+{q:"Number of words in the title All I Want for Christmas Is You",a:6,why:"Mariah Carey released it in 1994. It finally hit No. 1 in 2019."},
+{q:"Number of words in Ralphie's secret decoder message in A Christmas Story",a:6,why:"Be sure to drink your Ovaltine."},
+{q:"Number of letters in the name Hermey",a:6,why:"H-E-R-M-E-Y, the elf who wants to be a dentist."},
+// value 7
+{q:"Number of Walton children on The Waltons",a:7,why:"John-Boy and six siblings. The show began as the 1971 Christmas TV movie The Homecoming."},
+{q:"Number of letters in the name Clarice",a:7,why:"C-L-A-R-I-C-E, the doe who thinks Rudolph is cute in the 1964 special."},
+// value 8
+{q:"Number of letters in the name Griswold",a:8,why:"G-R-I-S-W-O-L-D, as in Clark Griswold."},
+{q:"Number of letters in the word Ovaltine",a:8,why:"O-V-A-L-T-I-N-E. A crummy commercial, says Ralphie."},
+{q:"Number of letters in the word Whoville",a:8,why:"W-H-O-V-I-L-L-E. Dr. Seuss wrote it Who-ville."},
+{q:"Number of letters in the word Gremlins",a:8,why:"G-R-E-M-L-I-N-S. The 1984 movie takes place at Christmas."},
+// value 9
+{q:"Number of letters in the name Chewbacca",a:9,why:"C-H-E-W-B-A-C-C-A, the star of the 1978 Star Wars Holiday Special."},
+{q:"Number of letters in the name Feliciano",a:9,why:"F-E-L-I-C-I-A-N-O, as in José Feliciano of Feliz Navidad."},
+{q:"Number of letters in Snow Miser",a:9,why:"S-N-O-W M-I-S-E-R, the icy brother in The Year Without a Santa Claus."},
+// value 10
+{q:"Number of letters in the word Tamagotchi",a:10,why:"T-A-M-A-G-O-T-C-H-I. Millions of kids found one under the tree in 1997."},
+{q:"Number of letters in Rankin Bass, the studio behind the stop-motion Rudolph and Santa Claus Is Comin' to Town",a:10,why:"R-A-N-K-I-N B-A-S-S. Arthur Rankin Jr. and Jules Bass made dozens of holiday specials."},
+);
 const Engine = (() => {
   function shuffle(arr, rnd) {
     rnd = rnd || Math.random;

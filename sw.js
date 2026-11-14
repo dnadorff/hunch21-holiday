@@ -1,5 +1,5 @@
-// Hunch 21 Holiday offline cache. Build 213a9c1f
-const CACHE = 'hunch21-holiday-213a9c1f';
+// Hunch 21 Holiday offline cache. Build 22203f15
+const CACHE = 'hunch21-holiday-22203f15';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './apple-touch-icon.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ASSETS); }).then(function () { return self.skipWaiting(); }));
